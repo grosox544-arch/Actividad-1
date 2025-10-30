@@ -1,0 +1,17 @@
+{
+  "name": "backend-sonrisa-perfecta",
+  "version": "1.0.0",
+  "description": "Backend para el sistema de gestión de pacientes de Sonrisa Perfecta",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Tiago Sanchez",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "uuid": "^13.0.0"
+  }
+}
